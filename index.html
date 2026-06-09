@@ -296,6 +296,37 @@
     }
 
     /* ── ABOUT ── */
+    .about-header {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      margin-bottom: 3rem;
+    }
+
+    .about-avatar {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      border: 1.5px solid var(--border);
+      flex-shrink: 0;
+      object-fit: cover;
+      transition: border-color 0.2s;
+    }
+
+    .about-avatar:hover { border-color: var(--accent); }
+
+    .about-avatar-info h2 {
+      margin-bottom: 0.25rem;
+      font-size: 1.5rem;
+    }
+
+    .about-avatar-info p {
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      color: var(--muted);
+      letter-spacing: 0.06em;
+    }
+
     .about-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -515,7 +546,13 @@
   <!-- ABOUT -->
   <section id="about">
     <p class="section-eyebrow">About</p>
-    <h2>Who is Ruliver</h2>
+    <div class="about-header">
+      <img src="ruliver-avatar.png" alt="Ruliver avatar" class="about-avatar" />
+      <div class="about-avatar-info">
+        <h2>Who is Ruliver</h2>
+        <p>Raúl Eduardo Rivero · iOS Developer</p>
+      </div>
+    </div>
     <div class="about-grid">
       <div class="about-text">
         <p>
